@@ -1,0 +1,5 @@
+import java.nio.file.*;import java.io.*;import java.util.*;
+public class FileHandler {
+    static void load(TeamList list)throws IOException {int line=1;for(String row:Files.readAllLines(Path.of("HackathonTeams.csv")).subList(1,Files.readAllLines(Path.of("HackathonTeams.csv")).size())){line++;try{String[] p=row.split(",",-1);if(p.length!=9)throw new IllegalArgumentException();int id=Integer.parseInt(p[0]);if(list.teams.stream().anyMatch(t->t.id==id))throw new IllegalArgumentException();Team t=TeamList.create(id,p[1],p[2],p[3],"S"+id,"sample"+id+"@example.test","2003-01-01","","Active");int[] scores=new int[5];for(int i=0;i<5;i++){scores[i]=Integer.parseInt(p[i+4]);if(scores[i]<0||scores[i]>5)throw new IllegalArgumentException();}t.evaluations.put("judge1",scores);t.evaluations.put("judge2",scores.clone());list.teams.add(t);}catch(RuntimeException e){throw new IOException("Invalid CSV line "+line,e);}}}
+    static void report(TeamList list)throws IOException{Files.writeString(Path.of("HackathonReport.txt"),list.report());}
+}

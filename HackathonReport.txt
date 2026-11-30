@@ -1,0 +1,20 @@
+HACKATHON REPORT
+100 | Team Innovate | UM | Web Development | Active | [4, 5, 4, 5, 5, 4, 5, 4, 5, 5] | TID 100 (TI) has an overall score of 4.60.
+101 | Cyber Titans | UTM | Cybersecurity | Active | [3, 4, 3, 4, 4, 3, 4, 3, 4, 4] | TID 101 (CT) has an overall score of 3.60.
+102 | AI Pioneers | UKM | Artificial Intelligence | Active | [5, 5, 5, 4, 5, 5, 5, 5, 4, 5] | TID 102 (AP) has an overall score of 4.80.
+103 | Code Warriors | USM | Mobile Applications | Active | [4, 4, 4, 3, 4, 4, 4, 4, 3, 4] | TID 103 (CW) has an overall score of 3.80.
+104 | Data Dreamers | UiTM | Artificial Intelligence | Active | [5, 4, 5, 4, 5, 5, 4, 5, 4, 5] | TID 104 (DD) has an overall score of 4.60.
+105 | Green Techies | UPM | Web Development | Active | [3, 3, 4, 4, 3, 3, 3, 4, 4, 3] | TID 105 (GT) has an overall score of 3.40.
+106 | Quantum Hackers | UMS | Cybersecurity | Active | [5, 5, 4, 5, 4, 5, 5, 4, 5, 4] | TID 106 (QH) has an overall score of 4.60.
+107 | Pixel Coders | MMU | Mobile Applications | Active | [4, 5, 4, 5, 4, 4, 5, 4, 5, 4] | TID 107 (PC) has an overall score of 4.40.
+108 | Web Sparks | UTAR | Web Development | Active | [2, 3, 4, 3, 2, 2, 3, 4, 3, 2] | TID 108 (WS) has an overall score of 2.80.
+109 | Mobile Minds | SEGi | Mobile Applications | Active | [3, 4, 5, 4, 3, 3, 4, 5, 4, 3] | TID 109 (MM) has an overall score of 3.80.
+110 | Neural Knights | APU | Artificial Intelligence | Active | [4, 5, 3, 4, 5, 4, 5, 3, 4, 5] | TID 110 (NK) has an overall score of 4.20.
+111 | Secure Bytes | TAR UMT | Cybersecurity | Active | [0, 2, 3, 1, 2, 0, 2, 3, 1, 2] | TID 111 (SB) has an overall score of 1.60.
+
+Top team: AI Pioneers
+Total teams: 12
+Evaluated teams: 12
+Average: 3.8499999999999996
+Minimum: 1.6
+Frequency (0-5): [2, 2, 8, 24, 48, 36]
